@@ -26,6 +26,15 @@ SITES = [
  ('zodiacopedia.com','Zodiacopedia'),('sitges.si','Sitges'),('santperederibes.si','Sant Pere de Ribes'),
  ('castelldefels.si','Castelldefels'),('vilanova.si','Vilanova i la Geltrú'),('santcugat.si','Sant Cugat'),
  ('garraf.si','Garraf'),('eivissa.si','Eivissa y Formentera'),('planetpedia.net','Planetpedia'),
+ ('medpedia.net','Medpedia'),('atencionprimaria.org','Atención Primaria'),('cardiolopedia.com','Cardiolopedia'),
+ ('dermatolopedia.org','Dermatolopedia'),('epidemiopedia.com','Epidemiopedia'),('gastroenteropedia.com','Gastroenteropedia'),
+ ('geneticapedia.com','Geneticapedia'),('gynecolopedia.com','Gynecolopedia'),('hematopedia.com','Hematopedia'),
+ ('hormonapedia.com','Hormonapedia'),('microbiolopedia.com','Microbiolopedia'),('neurolopedia.com','Neurolopedia'),
+ ('oculopedia.com','Oculopedia'),('oncolopedia.com','Oncolopedia'),('oralpedia.org','Oralpedia'),('orlpedia.com','Orlpedia'),
+ ('pediatripedia.com','Pediatripedia'),('pulmonopedia.com','Pulmonopedia'),('rheumatopedia.com','Rheumatopedia'),
+ ('traumatolopedia.com','Traumatolopedia'),('uronephropedia.com','Uronephropedia'),
+ ('vilafranca.si','Vilafranca del Penedès'),('calafell.si','Calafell'),('salou.si','Salou'),('cambrils.si','Cambrils'),
+ ('cadaques.si','Cadaqués'),('guias.ai','Guías.ai'),
 ]
 MAX_URLS_PER_SITE = int(os.environ.get('MAX_URLS_PER_SITE', '100000'))
 MAX_FETCH_PER_RUN = int(os.environ.get('MAX_FETCH_PER_RUN', '300000'))   # páginas nuevas por ejecución
