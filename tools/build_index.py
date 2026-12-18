@@ -35,6 +35,8 @@ SITES = [
  ('traumatolopedia.com','Traumatolopedia'),('uronephropedia.com','Uronephropedia'),
  ('vilafranca.si','Vilafranca del Penedès'),('calafell.si','Calafell'),('salou.si','Salou'),('cambrils.si','Cambrils'),
  ('cadaques.si','Cadaqués'),('guias.ai','Guías.ai'),
+ ('badalona.si','Badalona'),('gavamar.si','Gavà Mar'),('maresme.si','Maresme'),('penedes.si','Penedès'),
+ ('prevenir.si','prevenir.si'),
 ]
 MAX_URLS_PER_SITE = int(os.environ.get('MAX_URLS_PER_SITE', '100000'))
 MAX_FETCH_PER_RUN = int(os.environ.get('MAX_FETCH_PER_RUN', '300000'))   # páginas nuevas por ejecución
